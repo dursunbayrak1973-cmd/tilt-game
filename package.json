@@ -1,0 +1,10 @@
+{
+  "name": "tilt-game",
+  "version": "1.0.0",
+  "description": "Underwater fish-catching browser game.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "test": "node --check src/main.js"
+  }
+}
